@@ -13,8 +13,8 @@
 
   <figure style="margin:24px 0">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="../images/ai-cost-scale-hero.png">
-      <img src="../images/ai-cost-scale-hero.gif" width="1024" height="730" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="A resident's permit question fits on a slip. A long receipt lists the work behind one checked response.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-scale-hero.png">
+      <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-scale-hero.gif" width="1024" height="730" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="A resident's permit question fits on a slip. A long receipt lists the work behind one checked response.">
     </picture>
     <figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>One permit question, one answer.</strong> The city pays for every step in between, including the attempts that fail.</figcaption>
   </figure>
@@ -40,7 +40,7 @@
   <h2 style="margin:44px 0 12px;line-height:1.25">How a cheaper call can cost more</h2>
   <p>A smaller model may save money on each call but misroute more requests. Compare the same workload against the same acceptance criteria before changing models.</p>
   <figure style="margin:24px 0">
-    <img src="../images/ai-cost-receipts.jpg" alt="For the same 100 permit questions, workflow A costs $90 for 60 accepted answers ($1.50 each). Workflow B costs $100 for 80 accepted answers ($1.25 each)." loading="lazy" width="1600" height="846" style="display:block;width:100%;height:auto;border-radius:14px">
+    <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-receipts.jpg" alt="For the same 100 permit questions, workflow A costs $90 for 60 accepted answers ($1.50 each). Workflow B costs $100 for 80 accepted answers ($1.25 each)." loading="lazy" width="1600" height="846" style="display:block;width:100%;height:auto;border-radius:14px">
     <figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Illustrative example.</strong> Both workflows handle the same 100 permit questions. Which receipt would you rather pay?</figcaption>
   </figure>
   <p>Workflow B costs $10 more, but staff can accept 80 answers instead of 60. That brings the cost per accepted answer down from $1.50 to $1.25 &mdash; <strong>a saving of 25 cents per trusted outcome.</strong></p>
@@ -49,31 +49,31 @@
   <h3 style="font-size:24px;line-height:1.3;margin:36px 0 12px">Five design changes worth testing</h3>
   <p>Follow the fence question through the service. At each step, look for work you can remove without making the answer less reliable.</p>
   <div style="margin:28px 0;overflow:auto">
-    <img src="../images/ai-cost-routing.jpg" loading="lazy" alt="" width="130" height="130" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0">
+    <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-routing.jpg" loading="lazy" alt="" width="130" height="130" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0">
     <strong style="color:#456883;font-size:13px;letter-spacing:1.4px">01 &nbsp; MODEL ROUTING</strong>
     <h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">Does this step need the largest model?</h4>
     Try a smaller approved model to classify the request, extract the address or format the reply. Reserve deeper reasoning for cases where it improves the answer.
   </div>
   <div style="margin:28px 0;overflow:auto">
-    <img src="../images/ai-cost-context.jpg" loading="lazy" alt="" width="130" height="130" style="float:right;width:22%;max-width:130px;height:auto;margin:0 0 8px 5%">
+    <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-context.jpg" loading="lazy" alt="" width="130" height="130" style="float:right;width:22%;max-width:130px;height:auto;margin:0 0 8px 5%">
     <strong style="color:#456883;font-size:13px;letter-spacing:1.4px">02 &nbsp; CONTEXT</strong>
     <h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">Does the agent need the whole codebook?</h4>
     Retrieve the relevant fence provisions the resident can access. Summarize earlier turns, shorten instructions and expose only the tools this request needs.
   </div>
   <div style="margin:28px 0;overflow:auto">
-    <img src="../images/ai-cost-limits.jpg" loading="lazy" alt="" width="130" height="130" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0">
+    <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-limits.jpg" loading="lazy" alt="" width="130" height="130" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0">
     <strong style="color:#456883;font-size:13px;letter-spacing:1.4px">03 &nbsp; LOOP LIMITS</strong>
     <h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">When should the search stop?</h4>
     If the property lookup keeps failing, hand the question to staff. Cap retries, time, tokens and tool access. Require human approval for high-impact actions.
   </div>
   <div style="margin:28px 0;overflow:auto">
-    <img src="../images/ai-cost-batch.jpg" loading="lazy" alt="" width="130" height="130" style="float:right;width:22%;max-width:130px;height:auto;margin:0 0 8px 5%">
+    <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-batch.jpg" loading="lazy" alt="" width="130" height="130" style="float:right;width:22%;max-width:130px;height:auto;margin:0 0 8px 5%">
     <strong style="color:#456883;font-size:13px;letter-spacing:1.4px">04 &nbsp; CACHING AND BATCH WORK</strong>
     <h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">What can wait or be reused?</h4>
     Cache public guidance only while it remains current and permissions allow. Batch routine classification and evaluation work that the resident need not wait for.
   </div>
   <div style="margin:28px 0;overflow:auto">
-    <img src="../images/ai-cost-tracing.jpg" loading="lazy" alt="" width="130" height="130" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0">
+    <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-tracing.jpg" loading="lazy" alt="" width="130" height="130" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0">
     <strong style="color:#456883;font-size:13px;letter-spacing:1.4px">05 &nbsp; EVALUATION AND TRACING</strong>
     <h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">Did the change save staff any work?</h4>
     Run the same questions before and after the change. Compare model choice, calls, tools, tokens, latency and errors alongside completion, quality and staff corrections.
@@ -84,8 +84,8 @@
   <p>Seasonal demand can change a municipal budget quickly. A budget alert can flag a spike, but it cannot stop a retry loop already in progress. The webinar&rsquo;s three time frames help separate those responsibilities.</p>
   <figure style="margin:24px 0">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="../images/ai-cost-three-speeds.png">
-      <img src="../images/ai-cost-three-speeds.gif" loading="lazy" width="1024" height="730" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="A stopwatch marks request limits, a calendar marks workflow reviews and a ledger represents ongoing budget oversight.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-three-speeds.png">
+      <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-three-speeds.gif" loading="lazy" width="1024" height="730" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="A stopwatch marks request limits, a calendar marks workflow reviews and a ledger represents ongoing budget oversight.">
     </picture>
     <figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Figure 1.</strong> Developers can stop the next call. Service owners decide whether the workflow is worth funding.</figcaption>
   </figure>
@@ -103,8 +103,8 @@
   <p>A small pilot bill can hide a large operating commitment. Include licenses, inference, search, storage, integrations, monitoring, security, accessibility, support and product ownership.</p>
   <figure style="margin:24px 0">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="../images/ai-cost-estate.png">
-      <img src="../images/ai-cost-estate.gif" loading="lazy" width="1024" height="730" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="A library, city hall and fire station share a glass rail representing infrastructure paid for across separate budgets.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-estate.png">
+      <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-estate.gif" loading="lazy" width="1024" height="730" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="A library, city hall and fire station share a glass rail representing infrastructure paid for across separate budgets.">
     </picture>
     <figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Figure 2.</strong> When three departments use one search service, the invoice gives you the total. Usage records help you divide it fairly.</figcaption>
   </figure>
@@ -137,8 +137,8 @@
   <h2 style="margin:44px 0 12px;line-height:1.25">A practical 90-day reset</h2>
   <figure style="margin:24px 0">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="../images/ai-cost-garden.png">
-      <img src="../images/ai-cost-garden.gif" loading="lazy" width="1024" height="768" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="One planted plot represents an existing service. Measure its cost and quality in days 1–30, test changes in days 31–60 and decide what to fund in days 61–90.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-garden.png">
+      <img src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-garden.gif" loading="lazy" width="1024" height="768" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" alt="One planted plot represents an existing service. Measure its cost and quality in days 1–30, test changes in days 31–60 and decide what to fund in days 61–90.">
     </picture>
     <figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Figure 3.</strong> The planted plot is the permit service. Before funding the next one, check whether the city can answer more questions reliably at a sustainable cost.</figcaption>
   </figure>
