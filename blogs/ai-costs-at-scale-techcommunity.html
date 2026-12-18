@@ -1,0 +1,133 @@
+<p style="margin:0;color:#346477;font-size:13px;font-weight:700;letter-spacing:1.6px">FROM PILOT TO SUSTAINABLE SCALE</p>
+
+<p style="margin:0 0 24px;font-size:21px;line-height:1.45;color:#456171">How local-government leaders and developers can control spending without weakening service quality.</p>
+<figure style="margin:24px 0">
+<img alt="A resident's permit question fits on a slip. A long receipt lists the work behind one checked response." height="730" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-scale-hero.gif" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" width="1024"/>
+<figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>One permit question, one answer.</strong> The city pays for every step in between, including the attempts that fail.</figcaption>
+</figure>
+<p>A resident asks, <em>“Do I need a permit for a fence?”</em> The assistant looks up the ordinance, checks the property rules and drafts a reply. If it pulls the wrong ordinance, it may repeat the search and leave a staff member to correct the answer.</p>
+<p><strong>That extra work is easy to miss in a pilot.</strong> At citywide volume, every unnecessary search, oversized model and long response shows up on the bill. To keep adoption growing, give each service an accountable owner, a measurable outcome and limits on what the agent can do.</p>
+<div style="margin:32px 0;padding:20px 0;border-top:1px solid #c5d6e1;border-bottom:1px solid #c5d6e1">
+<strong style="font-size:13px;letter-spacing:1.4px">THE METRIC THAT MATTERS</strong>
+<p style="font-size:21px;line-height:1.4;margin:8px 0"><strong>Cost per trusted outcome = attributable cost ÷ accepted outcomes</strong></p>
+    Count a completed task only when it meets the municipality’s quality, security, accessibility, records and service standards.
+  </div>
+<h2 style="margin:44px 0 12px;line-height:1.25">Why AI costs rise faster than usage</h2>
+<p>Model price tells you what a call costs. Application design determines how many calls you make, what each carries and how much rework follows.</p>
+<ol style="padding-left:24px">
+<li style="margin-bottom:12px"><strong>Context gets sent again.</strong> A short follow-up can resend the instructions, conversation history, retrieved passages and tool definitions.</li>
+<li style="margin-bottom:12px"><strong>Agents multiply calls.</strong> One request can trigger planning, retrieval, tool use, validation and drafting. A routing mistake can repeat the whole sequence.</li>
+<li style="margin-bottom:12px"><strong>Pilot defaults stick.</strong> Broad searches, the largest model, generous output limits and every available tool can become expensive production defaults.</li>
+<li><strong>Departments duplicate work.</strong> Separate pilots pay for overlapping licenses, indexes, connectors, prompts and monitoring. One combined bill hides where the increase came from.</li>
+</ol>
+<p>Trace the full workflow, including staff corrections. For the fence question, ask: <strong>What did it cost to give the resident an answer the city can stand behind?</strong></p>
+<h2 style="margin:44px 0 12px;line-height:1.25">How a cheaper call can cost more</h2>
+<p>A smaller model may save money on each call but misroute more requests. Compare the same workload against the same acceptance criteria before changing models.</p>
+<figure style="margin:24px 0">
+<img alt="For the same 100 permit questions, workflow A costs $90 for 60 accepted answers ($1.50 each). Workflow B costs $100 for 80 accepted answers ($1.25 each)." height="846" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-receipts.jpg" style="display:block;width:100%;height:auto;border-radius:14px" width="1600"/>
+<figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Illustrative example.</strong> Both workflows handle the same 100 permit questions. Which receipt would you rather pay?</figcaption>
+</figure>
+<p>Workflow B costs $10 more, but staff can accept 80 answers instead of 60. That brings the cost per accepted answer down from $1.50 to $1.25 — <strong>a saving of 25 cents per trusted outcome.</strong></p>
+<p>Track completion, quality, support from authoritative sources, staff review time, latency and escalations alongside cost. Lower token use means little if staff spend longer correcting the result.</p>
+<h3 style="font-size:24px;line-height:1.3;margin:36px 0 12px">Five design changes worth testing</h3>
+<p>Follow the fence question through the service. At each step, look for work you can remove without making the answer less reliable.</p>
+<div style="margin:28px 0;overflow:auto">
+<img alt="" height="130" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-routing.jpg" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0" width="130"/>
+<strong style="color:#456883;font-size:13px;letter-spacing:1.4px">01   MODEL ROUTING</strong>
+<h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">Does this step need the largest model?</h4>
+    Try a smaller approved model to classify the request, extract the address or format the reply. Reserve deeper reasoning for cases where it improves the answer.
+  </div>
+<div style="margin:28px 0;overflow:auto">
+<img alt="" height="130" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-context.jpg" style="float:right;width:22%;max-width:130px;height:auto;margin:0 0 8px 5%" width="130"/>
+<strong style="color:#456883;font-size:13px;letter-spacing:1.4px">02   CONTEXT</strong>
+<h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">Does the agent need the whole codebook?</h4>
+    Retrieve the relevant fence provisions the resident can access. Summarize earlier turns, shorten instructions and expose only the tools this request needs.
+  </div>
+<div style="margin:28px 0;overflow:auto">
+<img alt="" height="130" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-limits.jpg" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0" width="130"/>
+<strong style="color:#456883;font-size:13px;letter-spacing:1.4px">03   LOOP LIMITS</strong>
+<h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">When should the search stop?</h4>
+    If the property lookup keeps failing, hand the question to staff. Cap retries, time, tokens and tool access. Require human approval for high-impact actions.
+  </div>
+<div style="margin:28px 0;overflow:auto">
+<img alt="" height="130" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-batch.jpg" style="float:right;width:22%;max-width:130px;height:auto;margin:0 0 8px 5%" width="130"/>
+<strong style="color:#456883;font-size:13px;letter-spacing:1.4px">04   CACHING AND BATCH WORK</strong>
+<h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">What can wait or be reused?</h4>
+    Cache public guidance only while it remains current and permissions allow. Batch routine classification and evaluation work that the resident need not wait for.
+  </div>
+<div style="margin:28px 0;overflow:auto">
+<img alt="" height="130" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-tracing.jpg" style="float:left;width:22%;max-width:130px;height:auto;margin:0 5% 8px 0" width="130"/>
+<strong style="color:#456883;font-size:13px;letter-spacing:1.4px">05   EVALUATION AND TRACING</strong>
+<h4 style="font-size:20px;line-height:1.3;margin:3px 0 6px">Did the change save staff any work?</h4>
+    Run the same questions before and after the change. Compare model choice, calls, tools, tokens, latency and errors alongside completion, quality and staff corrections.
+  </div>
+<p><strong>Two tests before rollout:</strong> Does the change reduce cost or calls per successful task? Does quality still meet the approved threshold? Test routine cases, unusual requests, inaccessible or restricted content and cases that require a handoff to staff.</p>
+<h2 style="margin:44px 0 12px;line-height:1.25">Manage AI spend at three speeds</h2>
+<p>Seasonal demand can change a municipal budget quickly. A budget alert can flag a spike, but it cannot stop a retry loop already in progress. The webinar’s three time frames help separate those responsibilities.</p>
+<figure style="margin:24px 0">
+<img alt="A stopwatch marks request limits, a calendar marks workflow reviews and a ledger represents ongoing budget oversight." height="730" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-three-speeds.gif" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" width="1024"/>
+<figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Figure 1.</strong> Developers can stop the next call. Service owners decide whether the workflow is worth funding.</figcaption>
+</figure>
+<h3>In the moment</h3>
+<p><strong>Developers:</strong> Choose the model and context. Limit outputs, tools, retries and tokens, and make sure the agent can stop safely.<br/>
+<strong>Service owners:</strong> Set risk boundaries and decide when staff must take over.</p>
+<h3>Over days and weeks</h3>
+<p><strong>Developers:</strong> Inspect traces, tune prompts and retrieval, test quality, cache stable context and retire weak configurations.<br/>
+<strong>Service owners:</strong> Review cost per outcome, quality, adoption and support workload.</p>
+<h3>Continuously</h3>
+<p><strong>Developers:</strong> Standardize gateways, monitoring, approved models, shared components and application lifecycle management.<br/>
+<strong>Service owners and finance:</strong> Set budgets, allocate costs, forecast demand and retire duplicate services.</p>
+<h2 style="margin:44px 0 12px;line-height:1.25">Budget and govern AI as a service</h2>
+<p>A small pilot bill can hide a large operating commitment. Include licenses, inference, search, storage, integrations, monitoring, security, accessibility, support and product ownership.</p>
+<figure style="margin:24px 0">
+<img alt="A library, city hall and fire station share a glass rail representing infrastructure paid for across separate budgets." height="730" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-estate.gif" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" width="1024"/>
+<figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Figure 2.</strong> When three departments use one search service, the invoice gives you the total. Usage records help you divide it fairly.</figcaption>
+</figure>
+<div style="margin:32px 0;padding:20px 0;border-top:1px solid #c5d6e1;border-bottom:1px solid #c5d6e1">
+<strong style="font-size:13px;letter-spacing:1.4px">FORECAST FROM SERVICE DEMAND</strong>
+<p style="margin:8px 0 0;font-size:19px"><strong>Forecast</strong> = (expected outcomes × calls per outcome × average call cost) + fixed platform and operating costs</p>
+</div>
+<p>Cap funding while demand and quality are uncertain. Consider capacity commitments once usage stabilizes. Track each service by department, owner, environment and cost center so finance can distinguish growing demand from inefficient design.</p>
+<h3>Minimum municipal controls</h3>
+<ul style="padding-left:22px">
+<li style="margin-bottom:10px"><strong>Ownership.</strong> Name the business and technical owners, funding source, service objective and review date.</li>
+<li style="margin-bottom:10px"><strong>Data and identity.</strong> Use least privilege, approved sources, managed identities, separate environments and permission-aware retrieval.</li>
+<li style="margin-bottom:10px"><strong>Records and audit.</strong> Determine whether prompts, outputs, decisions and traces are records. Apply retention, legal hold, eDiscovery and audit requirements.</li>
+<li style="margin-bottom:10px"><strong>Runtime enforcement.</strong> Use approved models and tools, quotas, rate and retry limits, timeouts, human approval and a kill switch.</li>
+<li><strong>Lifecycle.</strong> Version prompts and configurations, test against a fixed evaluation set and define when to retire pilots or duplicate services.</li>
+</ul>
+<h3>One monthly review, two views</h3>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin:18px 0">
+<div style="flex:1 1 260px;padding:18px;background:#edf5fa;color:#233b49;border-radius:10px">
+<strong>Leaders: Is the service worth it?</strong>
+<p style="margin:8px 0 0">Compare demand, forecast cost, cost per accepted outcome, time saved, quality, risk and impact on residents or staff.</p>
+</div>
+<div style="flex:1 1 260px;padding:18px;background:#ecf5f3;color:#233b49;border-radius:10px">
+<strong>Developers: What drove the change?</strong>
+<p style="margin:8px 0 0">Inspect tokens, calls per outcome, model mix, cache use, retrieval quality, tool calls, retries, latency and failures.</p>
+</div>
+</div>
+<p>End the review with a decision: <strong>scale, tune, hold, consolidate or retire.</strong> A busy, stable service may justify a different purchasing model. A rarely used or duplicate pilot should not automatically receive permanent funding.</p>
+<h2 style="margin:44px 0 12px;line-height:1.25">A practical 90-day reset</h2>
+<figure style="margin:24px 0">
+<img alt="One planted plot represents an existing service. Measure its cost and quality in days 1–30, test changes in days 31–60 and decide what to fund in days 61–90." height="768" loading="lazy" src="https://raw.githubusercontent.com/JonEricEubanks/public-assets/main/images/ai-cost-garden.gif" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 5px 22px #203e5017" width="1024"/>
+<figcaption style="margin-top:12px;font-size:15px;color:#486474"><strong>Figure 3.</strong> The planted plot is the permit service. Before funding the next one, check whether the city can answer more questions reliably at a sustainable cost.</figcaption>
+</figure>
+<details style="margin:24px 0">
+<summary style="cursor:pointer;color:#345c72"><strong>90-day checklist for service owners and developers</strong></summary>
+<p><strong>Days 1–30 · Measure.</strong> Inventory services, agents, licenses, data sources, owners and budgets. Record calls, quality, completion and staff effort. Calculate the cost per accepted outcome for each service.</p>
+<p><strong>Days 31–60 · Test.</strong> Start with the busiest or costliest workflows. Try smaller models, trim context, restrict tools, cap retries and reclaim idle licenses. Document which changes saved money without reducing quality.</p>
+<p><strong>Days 61–90 · Decide.</strong> Set budgets and runtime limits. Merge or retire duplicate pilots. Agree on a forecast, an owner and a monthly review date with finance, technology and service owners.</p>
+</details>
+<div style="margin:44px auto;padding:30px 0;border-top:1px solid #c5d6e1;border-bottom:1px solid #c5d6e1;text-align:center">
+<strong style="font:italic 30px/1.3 Georgia,serif;color:#254961">Scale outcomes, not consumption.</strong>
+<p style="margin:14px auto 0;max-width:550px">Go back to the resident at the counter. Can your team give them a reliable answer, explain what it cost and name the person responsible for the service?</p>
+</div>
+<h2>Further reading</h2>
+<ul style="padding-left:22px">
+<li><a href="https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/tokenomics--the-new-ai-currency--your-options-explained/4535040">Tokenomics – the new AI currency and your options explained</a></li>
+<li><a href="https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-from-pilots-to-measurable-returns/">The economics of agent optimization: From pilots to measurable returns</a></li>
+<li><a href="https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-four-ways-to-lower-the-cost/">The economics of agent optimization: Four ways to lower the cost</a></li>
+<li><a href="https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-context-engineering-for-enterprise-ai-agents/">Context engineering for enterprise AI agents</a></li>
+<li><a href="https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-how-ai-agent-governance-controls-cost-and-proves-roi/">How AI agent governance controls cost and proves ROI</a></li>
+</ul>
